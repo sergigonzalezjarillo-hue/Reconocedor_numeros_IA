@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reconocedor de Números con IA</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+</head>
+<body>
+  <main class="contenedorPrincipal">
+    <h1>Reconocedor de Números (0 - 9)</h1>
+
+    <section class="panelTrabajo">
+      <div class="columnaPizarra">
+        <canvas id="pizarraPrincipal" width="280" height="280"></canvas>
+
+        <div class="grupoBotones">
+          <button id="botonPredecir" type="button">Predecir</button>
+          <label for="entradaFoto" class="botonSubir">Subir foto</label>
+          <input type="file" id="entradaFoto" accept="image/*" hidden />
+          <button id="botonLimpiar" type="button">Borrar</button>
+        </div>
+
+        <p id="resultadoPrediccion">Cargando modelo de IA...</p>
+      </div>
+
+      <div class="columnaAnalisis">
+        <div class="cajaVistaIA">
+          <span>Lo que ve la IA (28×28)</span>
+          <canvas id="pizarraMini" width="28" height="28"></canvas>
+        </div>
+
+        <div id="listaProbabilidades" class="listaProbabilidades"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

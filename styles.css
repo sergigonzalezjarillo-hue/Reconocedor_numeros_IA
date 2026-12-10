@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #121212;
+  color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedorPrincipal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  max-width: 760px;
+  width: 100%;
+}
+
+.panelTrabajo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  width: 100%;
+}
+
+.columnaPizarra,
+.columnaAnalisis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+#pizarraPrincipal {
+  border: 2px solid #3f3f46;
+  border-radius: 12px;
+  background-color: #000000;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.grupoBotones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+button,
+.botonSubir {
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+  user-select: none;
+}
+
+button:hover,
+.botonSubir:hover {
+  opacity: 0.9;
+}
+
+#botonPredecir {
+  background-color: #22c55e;
+  color: #052e16;
+}
+
+.botonSubir {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+#botonLimpiar {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+#resultadoPrediccion {
+  font-size: 20px;
+  font-weight: 700;
+  min-height: 28px;
+  text-align: center;
+}
+
+.cajaVistaIA {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #a1a1aa;
+}
+
+#pizarraMini {
+  width: 96px;
+  height: 96px;
+  border: 1px solid #3f3f46;
+  border-radius: 8px;
+  background-color: #000000;
+  image-rendering: pixelated;
+}
+
+.listaProbabilidades {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 240px;
+}
+
+.filaProbabilidad {
+  display: grid;
+  grid-template-columns: 20px 1fr 48px;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.barraFondo {
+  height: 10px;
+  background-color: #27272a;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barraRelleno {
+  height: 100%;
+  width: 0%;
+  background-color: #52525b;
+  transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.filaProbabilidad.ganadora {
+  color: #4ade80;
+  font-weight: 700;
+}
+
+.filaProbabilidad.ganadora .barraRelleno {
+  background-color: #22c55e;
+}
